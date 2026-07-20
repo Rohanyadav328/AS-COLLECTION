@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AS Collection</title>
+    <meta
+      name="description"
+      content="AS Collection is a premium clothing brand in Meerut, offering trendy streetwear and casual fashion."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="hero.css" />
+    <link rel="stylesheet" href="featured.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="AS Collection home">
+          <img class="brand-logo" src="images/logo/logo.png" alt=" " />
+          <span class="brand-text">COLLECTION</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-panel"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="nav-panel">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#visit-store">Visit Store</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <button class="icon-btn" type="button" aria-label="Search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="6"></circle>
+                <path d="M20 20L16.65 16.65"></path>
+              </svg>
+            </button>
+            <a class="whatsapp-btn" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer">Chat Now</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-section">
+          <div class="hero-content">
+            <div class="hero-badge hero-animate hero-animate-delay-1">✨ TRENDING STREETWEAR | NOW OPEN IN MEERUT</div>
+            <h1 id="hero-title" class="hero-title">
+              <span class="hero-animate hero-animate-delay-2">WEAR</span>
+              <span class="hero-animate hero-animate-delay-3">THE TREND.</span>
+              <span class="hero-animate hero-animate-delay-4 gradient-text">OWN YOUR STYLE.</span>
+            </h1>
+            <p class="hero-description hero-animate hero-animate-delay-4">
+              Discover premium T-Shirts, Oversized Tees, Cargo Lowers, and everyday fashion designed for comfort, confidence, and modern style.
+            </p>
+
+            <div class="hero-actions hero-animate hero-animate-delay-4">
+              <a class="btn btn-primary" href="#collections">
+                Explore Latest Collection<span class="btn-icon">→</span>
+              </a>
+              <a class="btn btn-secondary" href="https://wa.me/919999999999">Chat on WhatsApp</a>
+            </div>
+
+            <ul class="hero-features" aria-label="Brand highlights">
+              <li class="hero-animate hero-animate-delay-4">Premium Quality</li>
+              <li class="hero-animate hero-animate-delay-4">Latest Fashion</li>
+              <li class="hero-animate hero-animate-delay-4">Affordable Prices</li>
+            </ul>
+          </div>
+
+          <div class="hero-media">
+            <div class="image-frame hero-image-animate">
+              <img src="images/hero.jpg" alt="Stylish AS Collection clothing displayed in a premium fashion setting" />
+              <span class="floating-badge badge-trending">🔥 Trending</span>
+              <span class="floating-badge badge-new">✨ New Collection</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="scroll-indicator" aria-label="Scroll down">
+          <span class="mouse-icon"></span>
+          <span>Scroll Down</span>
+        </div> -->
+      </section>
+
+      <section class="featured-section" id="collections" aria-labelledby="featured-title">
+        <div class="featured-shell">
+          <p class="featured-label">Featured Collections</p>
+          <h2 id="featured-title" class="featured-title">Discover Your Perfect Style</h2>
+          <p class="featured-description">
+            Explore our latest fashion collections crafted for everyday comfort, confidence and modern trends.
+          </p>
+
+          <div class="featured-grid">
+            <article class="collection-card">
+              <img class="collection-image" src="images/products/oversized.jpg" alt="Oversized T-Shirts collection" />
+              <div class="collection-overlay"></div>
+              <div class="card-arrow" aria-hidden="true">↗</div>
+              <div class="collection-content">
+                <span class="collection-badge">🔥 Trending</span>
+                <p class="collection-subtitle">Premium Streetwear</p>
+                <h3 class="collection-title">Oversized T-Shirts</h3>
+                <p class="collection-description">Relaxed fit. Premium cotton. Streetwear inspired.</p>
+                <a class="collection-btn" href="#">Explore <span class="btn-arrow">→</span></a>
+              </div>
+            </article>
+
+            <article class="collection-card">
+              <img class="collection-image" src="images/products/cargo.jpg" alt="Cargo and Lowers collection" />
+              <div class="collection-overlay"></div>
+              <div class="card-arrow" aria-hidden="true">↗</div>
+              <div class="collection-content">
+                <span class="collection-badge">✨ New</span>
+                <p class="collection-subtitle">Comfort Wear</p>
+                <h3 class="collection-title">Cargo &amp; Lowers</h3>
+                <p class="collection-description">Comfort meets style. Perfect everyday wear.</p>
+                <a class="collection-btn" href="#">View Collection <span class="btn-arrow">→</span></a>
+              </div>
+            </article>
+
+            <article class="collection-card">
+              <img class="collection-image" src="images/products/new.jpg" alt="New Arrivals collection" />
+              <div class="collection-overlay"></div>
+              <div class="card-arrow" aria-hidden="true">↗</div>
+              <div class="collection-content">
+                <span class="collection-badge">⭐ Popular</span>
+                <p class="collection-subtitle">Latest Drop</p>
+                <h3 class="collection-title">New Arrivals</h3>
+                <p class="collection-description">Fresh styles updated regularly.</p>
+                <a class="collection-btn" href="#">See What's New <span class="btn-arrow">→</span></a>
+              </div>
+            </article>
+
+            <article class="collection-card">
+              <img class="collection-image" src="images/products/bestseller.jpg" alt="Best Sellers collection" />
+              <div class="collection-overlay"></div>
+              <div class="card-arrow" aria-hidden="true">↗</div>
+              <div class="collection-content">
+                <span class="collection-badge">💎 Premium</span>
+                <p class="collection-subtitle">Customer Favourite</p>
+                <h3 class="collection-title">Best Sellers</h3>
+                <p class="collection-description">Customer favourite collections.</p>
+                <a class="collection-btn" href="#">View Collection <span class="btn-arrow">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section class="why-choose-section" aria-labelledby="why-choose-title">
+        <div class="why-choose-shell">
+          <div class="why-choose-header reveal-fade">
+            <p class="section-label">Small Label</p>
+            <h2 id="why-choose-title" class="section-title">WHY CHOOSE US</h2>
+            <h3 class="section-heading">Fashion That Fits Your Style</h3>
+            <p class="section-subtitle">
+              We bring together premium quality, modern trends, affordable prices, and excellent customer service to help you dress with confidence.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal-fade">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 4h10l2 4-2 2-1-2H8L7 6l-2-2Z"></path>
+                  <path d="M5 10h14v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"></path>
+                </svg>
+              </div>
+              <h3>Premium Fabric</h3>
+              <p>Soft, comfortable and long-lasting materials.</p>
+            </article>
+
+            <article class="feature-card reveal-fade">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l7 4v5c0 4.2-2.7 7.9-7 9-4.3-1.1-7-4.8-7-9V7l7-4Z"></path>
+                  <path d="m9.5 12 1.5 1.5 3.5-3.5"></path>
+                </svg>
+              </div>
+              <h3>Latest Fashion</h3>
+              <p>Stay updated with the newest trends.</p>
+            </article>
+
+            <article class="feature-card reveal-fade">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20"></path>
+                  <path d="M17.5 5.5c2.4 1.4 3.5 4 3.5 6.5s-1.1 5.1-3.5 6.5"></path>
+                  <path d="M6.5 5.5C4.1 6.9 3 9.5 3 12s1.1 5.1 3.5 6.5"></path>
+                </svg>
+              </div>
+              <h3>Affordable Pricing</h3>
+              <p>Stylish fashion without spending too much.</p>
+            </article>
+
+            <article class="feature-card reveal-fade">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l7 4v5c0 4.2-2.7 7.9-7 9-4.3-1.1-7-4.8-7-9V7l7-4Z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+              <h3>Quality Checked</h3>
+              <p>Every product is carefully selected before display.</p>
+            </article>
+
+            <article class="feature-card reveal-fade">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="10" cy="7" r="4"></circle>
+                  <path d="M20 8v6"></path>
+                  <path d="M23 11h-6"></path>
+                </svg>
+              </div>
+              <h3>Friendly Customer Support</h3>
+              <p>We help customers choose the perfect outfit.</p>
+            </article>
+
+            <article class="feature-card reveal-fade">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 6-9 11-9 11S3 16 3 10a9 9 0 0 1 18 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <h3>Easy Store Location</h3>
+              <p>Conveniently located on Bhola Road, Meerut.</p>
+            </article>
+          </div>
+
+          <div class="stats-strip" role="list" aria-label="Store highlights">
+            <div class="stat-item" role="listitem">
+              <span class="stat-number" data-target="100">0</span>
+              <span class="stat-label">Premium Collections</span>
+            </div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-number stat-text">Every Week</span>
+              <span class="stat-label">New Arrivals</span>
+            </div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-number stat-text">Growing Daily</span>
+              <span class="stat-label">Happy Visitors</span>
+            </div>
+            <div class="stat-item" role="listitem">
+              <span class="stat-number" data-target="100">0</span>
+              <span class="stat-label">Customer Satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="gallery-shell">
+          <div class="gallery-header reveal-fade">
+            <p class="section-label">Store Gallery</p>
+            <h2 id="gallery-title" class="section-title">Take a Look Inside AS Collection</h2>
+            <p class="section-subtitle">
+              Discover our modern store, latest collections, and welcoming shopping experience.
+            </p>
+          </div>
+
+          <div class="gallery-grid" role="list" aria-label="Store gallery images">
+            <button class="gallery-card gallery-card-large reveal-fade" type="button" data-index="0" aria-label="View store front image">
+              <img src="images/gallery/store-front.jpg" alt="Store front of AS Collection" onerror="this.onerror=null;this.src='';" />
+              <div class="gallery-card-content">
+                <span class="gallery-card-label">Store Front</span>
+              </div>
+              <span class="gallery-overlay" aria-hidden="true">+</span>
+            </button>
+            <button class="gallery-card reveal-fade" type="button" data-index="1" aria-label="View store interior image">
+              <img src="images/gallery/interior-1.jpg" alt="Interior view of AS Collection" onerror="this.onerror=null;this.src='';" />
+              <div class="gallery-card-content">
+                <span class="gallery-card-label">Interior</span>
+              </div>
+              <span class="gallery-overlay" aria-hidden="true">+</span>
+            </button>
+            <button class="gallery-card reveal-fade" type="button" data-index="2" aria-label="View store interior image">
+              <img src="images/gallery/interior-2.jpg" alt="Another interior view of the store" onerror="this.onerror=null;this.src='';" />
+              <div class="gallery-card-content">
+                <span class="gallery-card-label">Interior</span>
+              </div>
+              <span class="gallery-overlay" aria-hidden="true">+</span>
+            </button>
+            <button class="gallery-card reveal-fade" type="button" data-index="3" aria-label="View fashion products display">
+              <img src="images/gallery/products-1.jpg" alt="Products and clothing display" onerror="this.onerror=null;this.src='';" />
+              <div class="gallery-card-content">
+                <span class="gallery-card-label">T-Shirts</span>
+              </div>
+              <span class="gallery-overlay" aria-hidden="true">+</span>
+            </button>
+            <button class="gallery-card reveal-fade" type="button" data-index="4" aria-label="View premium clothing collection">
+              <img src="images/gallery/products-2.jpg" alt="Premium clothing collection display" onerror="this.onerror=null;this.src='';" />
+              <div class="gallery-card-content">
+                <span class="gallery-card-label">Cargo Collection</span>
+              </div>
+              <span class="gallery-overlay" aria-hidden="true">+</span>
+            </button>
+            <button class="gallery-card gallery-card-tall reveal-fade" type="button" data-index="5" aria-label="View fitting trial area">
+              <img src="images/gallery/trial-area.jpg" alt="Trial area inside AS Collection" onerror="this.onerror=null;this.src='';" />
+              <div class="gallery-card-content">
+                <span class="gallery-card-label">Billing Counter</span>
+              </div>
+              <span class="gallery-overlay" aria-hidden="true">+</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+        <div class="gallery-lightbox-inner">
+          <button class="gallery-lightbox-btn gallery-close" type="button" aria-label="Close preview">×</button>
+          <button class="gallery-lightbox-btn gallery-prev" type="button" aria-label="Previous image">←</button>
+          <img src="" alt="Expanded gallery view" />
+          <button class="gallery-lightbox-btn gallery-next" type="button" aria-label="Next image">→</button>
+        </div>
+      </div>
+
+      <section class="visit-store-section" id="visit-store" aria-labelledby="visit-store-title">
+        <div class="visit-store-shell">
+          <div class="visit-store-header reveal-fade">
+            <p class="section-label">Visit Our Store</p>
+            <h2 id="visit-store-title" class="section-title">Experience Fashion In Person</h2>
+            <p class="section-subtitle">
+              Visit AS Collection and explore the latest trendy T-Shirts, Oversized Tees, Cargo Lowers and more in a modern shopping environment.
+            </p>
+          </div>
+
+          <div class="visit-store-grid">
+            <article class="visit-info-card reveal-fade" itemscope itemtype="https://schema.org/Store">
+              <div class="visit-info-block">
+                <div class="visit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 6-9 11-9 11S3 16 3 10a9 9 0 0 1 18 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Address</h3>
+                  <p itemprop="name">AS Collection</p>
+                  <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                    <span itemprop="streetAddress">In Front of Luxmi Dairy Farm</span>,
+                    <span itemprop="addressLocality">Bhola Road</span>,
+                    <span itemprop="addressRegion">Meerut</span> –
+                    <span itemprop="postalCode">250002</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="visit-info-block">
+                <div class="visit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.62 2.6a2 2 0 0 1-.45 2.11L7.6 8.6a16 16 0 0 0 6 6l.17-.17a2 2 0 0 1 2.11-.45c.83.29 1.7.5 2.6.62A2 2 0 0 1 22 16.92Z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Contact</h3>
+                  <p><a href="tel:+919639133224">9639133224</a></p>
+                  <p><a href="tel:+919412808573">9412808573</a></p>
+                </div>
+              </div>
+
+              <div class="visit-info-block">
+                <div class="visit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 6v6l4 2"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Store Hours</h3>
+                  <p>Monday – Sunday</p>
+                  <p>10:00 AM – 9:00 PM</p>
+                </div>
+              </div>
+
+              <!-- <div class="visit-info-block">
+                <div class="visit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="7" width="18" height="13" rx="2"></rect>
+                    <path d="M3 10h18"></path>
+                    <path d="M8 3v4"></path>
+                    <path d="M16 3v4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <h3>Parking</h3>
+                  <p>Easy Parking Available</p>
+                </div>
+              </div> -->
+
+              <div class="visit-actions">
+                <a class="visit-btn visit-btn-primary" href="https://maps.app.goo.gl/hpnLPBR7iZa6EWV9A" target="_blank" rel="noopener noreferrer">Get Directions</a>
+                <a class="visit-btn visit-btn-secondary" href="https://wa.me/919639133224" target="_blank" rel="noopener noreferrer">
+                  <span aria-hidden="true">💬</span> Chat on WhatsApp
+                </a>
+              </div>
+            </article>
+
+            <div class="visit-map-card reveal-fade">
+              <iframe
+                title="AS Collection location map"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=AS%20Collection%20Bhola%20Road%20Meerut&z=14&output=embed"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews-section" aria-labelledby="reviews-title">
+        <div class="reviews-shell">
+          <div class="reviews-header reveal-fade">
+            <p class="section-label">Customer Reviews</p>
+            <h2 id="reviews-title" class="section-title">What Our Customers Say</h2>
+            <p class="section-subtitle">
+              We are excited to welcome our first customers. Genuine customer reviews and experiences will be displayed here as they become available.
+            </p>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card reveal-fade" aria-label="Customer review placeholder">
+              <div class="review-avatar" aria-hidden="true">A</div>
+              <div class="review-stars" aria-label="Five star review placeholder">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <h3>Customer Name</h3>
+              <p>“Your review could be featured here after your visit.”</p>
+              <div class="review-meta">
+                <span>Verified Customer</span>
+                <span class="review-badge" aria-hidden="true">✓</span>
+              </div>
+            </article>
+
+            <article class="review-card reveal-fade" aria-label="Customer review placeholder">
+              <div class="review-avatar" aria-hidden="true">S</div>
+              <div class="review-stars" aria-label="Five star review placeholder">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <h3>Customer Name</h3>
+              <p>“We look forward to hearing about your shopping experience.”</p>
+              <div class="review-meta">
+                <span>Verified Customer</span>
+                <span class="review-badge" aria-hidden="true">✓</span>
+              </div>
+            </article>
+
+            <article class="review-card reveal-fade" aria-label="Customer review placeholder">
+              <div class="review-avatar" aria-hidden="true">R</div>
+              <div class="review-stars" aria-label="Five star review placeholder">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <h3>Customer Name</h3>
+              <p>“Thank you for supporting our newly opened store.”</p>
+              <div class="review-meta">
+                <span>Verified Customer</span>
+                <span class="review-badge" aria-hidden="true">✓</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="review-cta reveal-fade">
+            <div>
+              <h3>Be One of Our First Happy Customers</h3>
+              <p>Visit AS Collection today and share your shopping experience.</p>
+            </div>
+            <div class="review-cta-actions">
+              <a class="visit-btn visit-btn-primary" href="#visit-store-title">Visit Our Store</a>
+              <a class="visit-btn visit-btn-secondary" href="https://www.google.com" target="_blank" rel="noopener noreferrer">Write a Google Review</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-shell">
+          <div class="about-image reveal-fade">
+            <img src="images/about/store-owner.jpg" alt="AS Collection store and lifestyle setting" onerror="this.onerror=null;this.src='';" />
+            <span class="about-badge">✨ Newly Opened</span>
+            <span class="about-shape about-shape-one" aria-hidden="true"></span>
+            <span class="about-shape about-shape-two" aria-hidden="true"></span>
+          </div>
+
+          <div class="about-content reveal-fade">
+            <p class="section-label">About Us</p>
+            <h2 id="about-title" class="section-title">Fashion That Reflects Your Personality</h2>
+            <p class="section-subtitle">
+              At AS Collection, we believe great fashion should be stylish, comfortable and affordable for everyone.
+            </p>
+
+            <div class="about-card">
+              <h3>Welcome to AS Collection</h3>
+              <p>
+                AS Collection is a newly opened clothing store in Meerut dedicated to bringing modern fashion at affordable prices. We carefully select stylish T-Shirts, Oversized Tees, Cargo Lowers and casual wear so every customer can find something they love.
+              </p>
+              <p>
+                Whether you're looking for everyday comfort or the latest fashion trends, we're here to help you choose clothing that matches your personality and lifestyle.
+              </p>
+
+              <div class="about-highlights">
+                <div class="about-highlight">
+                  <div class="about-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 3l7 4v5c0 4.2-2.7 7.9-7 9-4.3-1.1-7-4.8-7-9V7l7-4Z"></path>
+                      <path d="m9.5 12 1.5 1.5 3.5-3.5"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4>Trendy Collections</h4>
+                    <p>Fresh styles with a modern edge.</p>
+                  </div>
+                </div>
+
+                <div class="about-highlight">
+                  <div class="about-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2v20"></path>
+                      <path d="M17.5 5.5c2.4 1.4 3.5 4 3.5 6.5s-1.1 5.1-3.5 6.5"></path>
+                      <path d="M6.5 5.5C4.1 6.9 3 9.5 3 12s1.1 5.1 3.5 6.5"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4>Affordable Prices</h4>
+                    <p>Stylish fashion without overpaying.</p>
+                  </div>
+                </div>
+
+                <div class="about-highlight">
+                  <div class="about-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 4h10l2 4-2 2-1-2H8L7 6l-2-2Z"></path>
+                      <path d="M5 10h14v8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4>Premium Quality</h4>
+                    <p>Comfort-focused pieces crafted to last.</p>
+                  </div>
+                </div>
+
+                <div class="about-highlight">
+                  <div class="about-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="10" cy="7" r="4"></circle>
+                      <path d="M20 8v6"></path>
+                      <path d="M23 11h-6"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h4>Friendly Customer Service</h4>
+                    <p>Helpful guidance to find your perfect style.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="about-actions">
+                <a class="visit-btn visit-btn-primary" href="#featured-title">Explore Collections</a>
+                <a class="visit-btn visit-btn-secondary" href="#visit-store-title">Visit Our Store</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section" aria-labelledby="cta-title">
+        <div class="cta-shell">
+          <div class="cta-orb orb-one" aria-hidden="true"></div>
+          <div class="cta-orb orb-two" aria-hidden="true"></div>
+          <div class="cta-orb orb-three" aria-hidden="true"></div>
+
+          <div class="cta-ornaments" aria-hidden="true">
+            <span class="cta-ornament ornament-shirt">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M22 16h20l4 8-6 4-2-4H24l-2 4-6-4 4-8Z" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M18 28h28v10c0 7.2-5.8 13-13 13s-13-5.8-13-13V28Z" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </span>
+            <span class="cta-ornament ornament-hanger">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M32 10c6 0 10 4.3 10 9.4 0 3.5-1.6 5.7-4.8 7.8L27 31.2c-1.2 1-1.9 2.6-1.9 4.2V42" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M32 10c-6 0-10 4.3-10 9.4 0 3.5 1.6 5.7 4.8 7.8L37 31.2c1.2 1 1.9 2.6 1.9 4.2V42" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M26 42h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="cta-ornament ornament-bag">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M24 24V18c0-4.4 3.6-8 8-8s8 3.6 8 8v6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <rect x="18" y="24" width="28" height="26" rx="5" stroke="currentColor" stroke-width="2.4"></rect>
+                <path d="M24 34h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+            <span class="cta-ornament ornament-sparkles">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M32 8v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M32 44v12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M8 32h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M44 32h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M16 16l8 8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M40 40l8 8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M16 48l8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+                <path d="M40 24l8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+              </svg>
+            </span>
+          </div>
+
+          <div class="cta-content reveal-fade">
+            <p class="cta-label">READY TO UPGRADE YOUR STYLE?</p>
+            <h2 id="cta-title">Visit AS Collection Today</h2>
+            <p class="cta-subtitle">
+              Explore trendy fashion, premium quality clothing and affordable prices. We look forward to welcoming you to our store in Meerut.
+            </p>
+
+            <div class="cta-actions" role="group" aria-label="Contact options">
+              <a class="cta-btn cta-btn-primary" href="https://maps.app.goo.gl/hpnLPBR7iZa6EWV9A" target="_blank" rel="noopener noreferrer">📍 Get Directions</a>
+              <a class="cta-btn cta-btn-secondary" href="https://wa.me/919639133224" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
+              <a class="cta-btn cta-btn-tertiary" href="tel:+919639133224">📞 Call Now</a>
+            </div>
+
+            <div class="cta-badges" aria-label="Store highlights">
+              <span class="cta-badge">✔ Trendy Collections</span>
+              <span class="cta-badge">✔ Affordable Prices</span>
+              <span class="cta-badge">✔ Premium Quality</span>
+              <span class="cta-badge">✔ Friendly Support</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-label="Footer">
+      <div class="footer-shell">
+        <div class="footer-grid">
+          <div class="footer-column footer-brand-column">
+            <a class="footer-brand" href="#" aria-label="AS Collection home">
+              <img src="images/logo.png" alt="AS Collection logo" onerror="this.style.display='none'; this.parentElement.querySelector('.footer-brand-text').style.display='inline-flex';" />
+              <span class="footer-brand-text">AS COLLECTION</span>
+            </a>
+            <p>
+              AS Collection brings trendy fashion, premium quality T-Shirts, Oversized Tees, Cargo Lowers and casual wear to customers in Meerut at affordable prices.
+            </p>
+          </div>
+
+          <!-- <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#featured-title">Collections</a></li>
+              <li><a href="#visit-store-title">Visit Our Store</a></li>
+            </ul>
+          </div> -->
+
+          <div class="footer-column">
+            <h3>Contact Information</h3>
+            <ul class="footer-contact-list">
+              <li>
+                <span class="footer-icon" aria-hidden="true">📍</span>
+                <a href="https://maps.app.goo.gl/hpnLPBR7iZa6EWV9A" target="_blank" rel="noopener noreferrer">In Front of Luxmi Dairy Farm, Bhola Road, Meerut – 250002</a>
+              </li>
+              <li>
+                <span class="footer-icon" aria-hidden="true">📞</span>
+                <a href="tel:+919639133224">9639133224</a>
+                <span class="footer-phone-sep">/</span>
+                <a href="tel:+919412808573">9412808573</a>
+              </li>
+              <li>
+                <span class="footer-icon" aria-hidden="true">✉</span>
+                <a href="mailto:info@ascollection.in">info@ascollection.in</a>
+              </li>
+              <li>
+                <span class="footer-icon" aria-hidden="true">🕒</span>
+                <span>Monday – Sunday<br />10:00 AM – 9:00 PM</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Follow Us</h3>
+            <div class="footer-socials" aria-label="Social links">
+              <a href="https:https://www.instagram.com/ascollection0016?igsh=MXRkNDlvYWpmdnY3cg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4.5"></circle>
+                  <circle cx="17.5" cy="6.5" r="1"></circle>
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 8h2V5h-2a3 3 0 0 0-3 3v2H8v3h3v8h3v-8h2l1-3h-3V8Z"></path>
+                </svg>
+              </a>
+              <a href="https://wa.me/919639133224" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 20.5l1.2-4.3A8.9 8.9 0 1 1 21 12.1a8.9 8.9 0 0 1-12.9 8.2L5 20.5Z"></path>
+                  <path d="M9.5 9.2c.3-.6 1-.9 1.5-.9.4 0 .8.1 1 .3.3.2.4.5.4.9 0 .6-.3 1.1-.8 1.6-.2.2-.2.4-.1.6.2.7.8 1.3 1.3 1.8.4.4.9.6 1.5.8.2.1.4.1.5-.1.4-.3.6-.8.9-1.2.2-.3.5-.4.8-.3.4 0 .8.1 1.1.3.3.2.5.5.7.8.2.4.2.8-.1 1.2-.6 1-1.5 1.6-2.5 1.9a6.7 6.7 0 0 1-3.2.3A6.9 6.9 0 0 1 7 15.7a6.7 6.7 0 0 1-.7-4.1 6.8 6.8 0 0 1 2.4-3.6c.2-.2.4-.4.7-.5.4-.1.8-.1 1.1.2Z"></path>
+                </svg>
+              </a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 8a3 3 0 0 0-2-2C18.5 5 12 5 12 5s-6.5 0-8 1a3 3 0 0 0-2 2"></path>
+                  <path d="M2 8v8a3 3 0 0 0 2 2c1.5 1 8 1 8 1s6.5 0 8-1a3 3 0 0 0 2-2V8"></path>
+                  <path d="m10 9 5 3-5 3V9Z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 AS Collection. All Rights Reserved.</p>
+          <p>Designed &amp; Developed by <span>Rohan Yadav</span></p>
+        </div>
+      </div>
+
+      <a class="back-to-top" href="#top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 19V5"></path>
+          <path d="m5 12 7-7 7 7"></path>
+        </svg>
+      </a>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="main.js"></script>
+    <script src="featured.js"></script>
+  </body>
+</html>
